@@ -1,2 +1,2 @@
-google-cloud-storage==3.18.1
-PyYAML==6.0.4
+google-cloud-storage==3.18.2
+PyYAML==6.0.5

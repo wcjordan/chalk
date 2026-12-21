@@ -3,4 +3,4 @@
 # These are used for development or linting
 black==26.12.0
 flake8==7.5.0
-pylint==4.2.0
+pylint==4.2.1
