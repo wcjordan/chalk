@@ -6,4 +6,4 @@ flake8==7.5.0
 pylint==4.2.1
 pytest==9.2.0
 pytest-cov==7.1.0
-syrupy==7.0.4
+syrupy==8.0.1
